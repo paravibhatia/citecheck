@@ -266,9 +266,6 @@ Submit a factual claim and receive a Supported, Refuted, or Not Enough Informati
 ## Author
 
 **Paravi Bhatia**
-
-GitHub: [Add your GitHub profile link]
-
 Project Demo: https://huggingface.co/spaces/paravi/citecheck
 
 ---
