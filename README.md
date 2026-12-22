@@ -257,7 +257,7 @@ Potential improvements include:
 
 Try CiteCheck here:
 
-**[Launch CiteCheck on Hugging Face Spaces](https://huggingface.co/spaces/paravi/citecheck)**
+**(https://huggingface.co/spaces/paravi/citecheck)**
 
 Submit a factual claim and receive a Supported, Refuted, or Not Enough Information verdict with retrieved evidence.
 
